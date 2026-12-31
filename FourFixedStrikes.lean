@@ -1,5 +1,8 @@
-/- Proofs for Four Fixed Strikes. The financial interpretation uses Liu's
-separate reduction. The declarations below concern the finite calibration test. -/
+/- Infinity Starts at Four
+The Sharp Threshold for Weak Arbitrage Menus
+
+The declarations below concern the finite calibration test.
+The financial interpretation uses Liu's separate reduction. -/
 import lower.Sparse
 import lower.Interpolate
 import literature.ThreeStrikes

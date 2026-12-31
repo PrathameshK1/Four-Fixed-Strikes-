@@ -1,8 +1,12 @@
-# Four Fixed Strikes
+# Infinity Starts at Four
 
-How many distinct strike prices does it take to make an option consistency test run for arbitrarily many rounds?
+*The Sharp Threshold for Weak Arbitrage Menus*
 
-**Four suffice.** Count distinct strikes across all maturities. On the grid specified below, at most three strikes force the test to stabilize within two rounds. If the initial feasible mean is unique, one round suffices. The same four strikes **9, 17, 21 and 24** can make the first empty round any integer `n ≥ 2`, even with at most three calls quoted on each date.
+A trader can prepare a finite menu of strategies for each of the markets studied here. Can one number bound the size of the smallest such menu, no matter how many maturities the market has?
+
+**Three strikes give a bound. Four remove it.** Count distinct strike prices across all maturities. On the grid below, the finite option consistency test stabilizes within two rounds for at most three strikes, and within one if the feasible mean is unique. With just **9, 17, 21 and 24** as strikes, the first empty round can be any integer `n ≥ 2`. At most three calls are quoted on any single date.
+
+Under [Liu’s menu formula](#financial-interpretation), the smallest menu for the four-strike example at depth `n` contains exactly `n + 1` strategies. Each example is finite. The minimum menu size has no upper bound across the family.
 
 [Lean proof entry point](FourFixedStrikes.lean) · [Three-strike example](literature/ThreeStrikes.md) · [Generated quote table](examples/three_rounds.csv) · [Numerical checks](examples/calendar.json)
 
