@@ -1,0 +1,78 @@
+name = "fourFixedStrikes"
+version = "0.1.0"
+defaultTargets = ["FourFixedStrikes", "quotes"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c211948581bde9846a99e32d97a03f0d5307c31e"
+
+[[lean_lib]]
+name = "FourFixedStrikes"
+roots = [
+  "FourFixedStrikes",
+  "Schedule",
+  "four.Calendar",
+  "four.Fatal",
+  "four.Final",
+  "four.Market",
+  "four.RealMarks",
+  "four.RowF",
+  "four.RowG",
+  "four.RowH",
+  "four.RowI",
+  "four.RowJ",
+  "four.RowO",
+  "literature.ThreeStrikes",
+  "lower.Cells",
+  "lower.Defs",
+  "lower.Direction",
+  "lower.Final",
+  "lower.First",
+  "lower.FirstGap",
+  "lower.FirstMarks",
+  "lower.FirstSpread",
+  "lower.Hull",
+  "lower.Interpolate",
+  "lower.Laws",
+  "lower.Lift",
+  "lower.Local",
+  "lower.Panel",
+  "lower.Projection",
+  "lower.ProjectionCompact",
+  "lower.ProjectionMarks",
+  "lower.ProjectionSupport",
+  "lower.Rounds",
+  "lower.Rows",
+  "lower.Sparse",
+  "lower.Strip",
+  "lower.StripBase",
+  "lower.StripCross",
+  "lower.StripMono",
+  "lower.StripPair",
+  "lower.StripSplit",
+  "lower.StripValley",
+  "lower.Upper",
+  "lower.Variations",
+  "shorter.BoundedLaws",
+  "shorter.CapDepth",
+  "shorter.CapLive",
+  "shorter.CapNecessary",
+  "shorter.Export",
+  "shorter.Fatal",
+  "shorter.Final",
+  "shorter.Flex",
+  "shorter.Live",
+  "shorter.Market",
+  "shorter.Physical",
+  "shorter.Precision",
+  "shorter.Quotes",
+  "shorter.Schedule",
+  "shorter.Shave",
+  "shorter.Table",
+  "shorter.Terminal"
+]
+
+[[lean_exe]]
+name = "quotes"
+root = "QuoteTable"
